@@ -58,7 +58,7 @@
     "@types/node": "^26.6.12",
     "aws-sdk-client-mock": "^4.1.0",
     "aws-sdk-client-mock-vitest": "^8.0.0",
-    "es-check": "^9.9.1",
+    "es-check": "^9.9.2",
     "rimraf": "^6.1.5",
     "typescript": "^7.1.2",
     "vite": "^8.4.4",
