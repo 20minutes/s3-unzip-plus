@@ -816,10 +816,10 @@ electron-to-chromium@^1.5.486:
   resolved "https://registry.yarnpkg.com/electron-to-chromium/-/electron-to-chromium-1.5.503.tgz#e1fc0c3eb6624a59027afdbb7606ce554b523f38"
   integrity sha512-6HYhslZLU7eTAmH/tryVGBETKLZHzk/77enRp95NxDAeGPH4mnEAeVJkwo5gK67duALbzUSH6oG4Jdcq9W/GKw==
 
-es-check@^9.9.1:
-  version "9.9.1"
-  resolved "https://registry.yarnpkg.com/es-check/-/es-check-9.9.1.tgz#d25990ee5070a92ce8486bac04e1784fb371bf96"
-  integrity sha512-B69KKEYsh7Vqsp2EXws6gaqFdgzVMyvynXHXLAGy3DQAFHYTqtHSyEdg3SuUOyAX2/scMTk9luiMD0tkUakMFw==
+es-check@^9.9.2:
+  version "9.9.2"
+  resolved "https://registry.yarnpkg.com/es-check/-/es-check-9.9.2.tgz#b7eaedace78771b4b5c358d71996eb6c59ea9e69"
+  integrity sha512-rc4sb8v2DJ+L7Z21C2K1QuEfq88wBS68zr4hZ21tr97Bn62SDJ1RZxA9/XLe0ffVzvPUvkyfxCirJEBFpt7ocg==
   dependencies:
     acorn "8.19.0"
     browserslist "4.29.6"
